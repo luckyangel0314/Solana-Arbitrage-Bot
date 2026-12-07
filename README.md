@@ -1,5 +1,3 @@
-## ✨[📞💻](https://t.me/blockchainDeveloper_Ben)  Don't take this document lightly.
-
 # Solana Arbitrage Bot Architecture
 
 ## On-Chain Arbitrage Limitations
